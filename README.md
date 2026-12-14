@@ -14,27 +14,28 @@ Enter multiple course codes separated by spaces, and the extension automatically
 
 Useful for shortlisting electives, comparing grading distributions and planning course registration.
 
-[Watch Demo](demo.mp4) · [Download Extension](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) · [Report an Issue](https://github.com/himu23/asc_grading_stats_iitb/issues)
+[Watch Demo](demo.mp4) · [Report an Issue](https://github.com/himu23/asc_grading_stats_iitb/issues)
 
 ![ASC Grade Explorer](img.png)
 
 ## Quick Start
 
-1. [Download](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) and extract the repository.
-2. Open `chrome://extensions/` in Chrome or `brave://extensions/` in Brave.
-3. Enable **Developer mode** in the top-right corner.
-4. Click **Load unpacked**.
-5. Select the `ext_src` folder from the downloaded repository.
-6. Log in to [ASC IIT Bombay](https://asc.iitb.ac.in/) and navigate to **Grading Statistics**.
-7. Click the extension icon in your browser toolbar.
-8. Enter your course codes separated by spaces.
+1. Download or clone this repository.
+2. Extract the ZIP file if you downloaded the repository.
+3. Open `chrome://extensions/` in Chrome or `brave://extensions/` in Brave.
+4. Enable **Developer mode** in the top-right corner.
+5. Click **Load unpacked** in the top-left corner.
+6. Select the `ext_src` folder from the downloaded repository.
+7. Log in to [ASC IIT Bombay](https://asc.iitb.ac.in/) and navigate to **Grading Statistics**.
+8. Click the extension icon in your browser toolbar.
+9. Enter your course codes separated by spaces.
 
    ```text
    CS101 MA105 CE102
    ```
 
-9. Click **Execute Fetch** and keep the extension popup open until the process completes.
-10. Click **Copy Table** to paste the results into Excel or Google Sheets.
+10. Click **Execute Fetch** and keep the extension popup open until the process completes.
+11. Click **Copy Table** to paste the results into Excel or Google Sheets.
 
 ## Features
 
@@ -57,13 +58,15 @@ Useful for shortlisting electives, comparing grading distributions and planning 
 
 ## Installation
 
-### Step 1. Download the repository
+### Step 1. Download or clone this repository
 
-[Download ZIP](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip)
+#### Option 1. Download ZIP
 
-Extract the downloaded ZIP file.
+1. Click the green **Code** button at the top of this repository.
+2. Select **Download ZIP**.
+3. Extract the downloaded ZIP file.
 
-Alternatively, clone the repository using Git.
+#### Option 2. Clone using Git
 
 ```bash
 git clone https://github.com/himu23/asc_grading_stats_iitb.git
@@ -84,10 +87,12 @@ Enable the **Developer mode** toggle in the top-right corner.
 
 ### Step 4. Load the extension
 
-1. Click **Load unpacked**.
-2. Navigate to the downloaded repository.
+1. Click **Load unpacked** in the top-left corner.
+2. Navigate to the downloaded or cloned repository.
 3. Select the `ext_src` folder.
 4. Pin **ASC Grade Explorer** to your browser toolbar for easy access.
+
+> Make sure you select the `ext_src` folder containing the `manifest.json` file.
 
 The extension is now ready to use.
 
@@ -208,7 +213,10 @@ For a search performed in 2026, the extension checks semesters in the following 
 2025 Semester 1
 2024 Semester 2
 2024 Semester 1
-...
+2023 Semester 2
+2023 Semester 1
+2022 Semester 2
+2022 Semester 1
 2021 Semester 2
 2021 Semester 1
 ```
@@ -499,6 +507,13 @@ Avoid mixing plain-text and curly-brace formats.
 2. Find **ASC Grade Explorer**.
 3. Click the pin icon next to the extension.
 
+### Failed to load extension
+
+- Make sure you have extracted the downloaded ZIP file.
+- Make sure Developer mode is enabled.
+- Select the `ext_src` folder containing `manifest.json`.
+- Avoid selecting the entire repository folder.
+
 ## Development
 
 No dependency installation or build process is required.
@@ -551,4 +566,4 @@ See the [LICENSE](LICENSE) file for details.
 
 Developed by [Himanshu Shete](https://github.com/himu23)
 
-Civil Engineering | CSE Minor | IIT Bombay
+Civil Engineering | IIT Bombay
