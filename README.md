@@ -1,3 +1,15 @@
+quick steps:
+1) download/clone the repo.
+2) open chrome(or brave) and go to chrome://extensions
+3) enable developer mode in the top right corner.
+4) click "Load unpacked" in the top left.
+5) select the ext_src folder from the downloaded repo.
+6) login to asc.iitb.ac.in. go to grading statistics
+7) click the extension icon in the browser toolbar.
+8) enter course codes in this format {CS101}{MA105}{CE102}.
+9) wait for the extension to do its work.
+10) use the Copy Table button to paste data into Excel.
+
 # ASC Grade Explorer | IIT Bombay
 
 A browser extension that helps IIT Bombay students fetch and compare grading statistics for multiple courses directly from ASC.
@@ -10,12 +22,12 @@ Useful for shortlisting electives, comparing grading distributions and planning 
 
 ## Features
 
-- **Multiple course lookup** — Fetch grading statistics for multiple courses in one go.
-- **Automatic semester search** — Find the latest available grading data without manually switching years and semesters.
-- **Section-wise results** — View grade distributions separately for each section.
-- **Combined results table** — Compare multiple courses in one place.
-- **Copy to spreadsheet** — Copy the entire table into Excel or Google Sheets.
-- **Duplicate removal** — Repeated course codes are automatically removed.
+- **Multiple course lookup** : Fetch grading statistics for multiple courses in one go.
+- **Automatic semester search** : Find the latest available grading data without manually switching years and semesters.
+- **Section-wise results** : View grade distributions separately for each section.
+- **Combined results table** : Compare multiple courses in one place.
+- **Copy to spreadsheet** : Copy the entire table into Excel or Google Sheets.
+- **Duplicate removal** : Repeated course codes are automatically removed.
 
 ## Demo
 
