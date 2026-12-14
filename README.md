@@ -1,3 +1,15 @@
+quick steps:
+1) download/clone the repo.
+2) open chrome(or brave) and go to chrome://extensions
+3) enable developer mode in the top right corner.
+4) click "Load unpacked" in the top left.
+5) select the ext_src folder from the downloaded repo.
+6) login to asc.iitb.ac.in. go to grading statistics
+7) click the extension icon in the browser toolbar.
+8) enter course codes space separated: CS101 MA105 CE102
+9) wait for the extension to do its work.
+10) use the Copy Table button to paste data into Excel.
+
 # ASC Grade Explorer | IIT Bombay
 
 ![GitHub stars](https://img.shields.io/github/stars/himu23/asc_grading_stats_iitb?style=flat)
@@ -18,7 +30,7 @@ Useful for shortlisting electives, comparing grading distributions and planning 
 
 ![ASC Grade Explorer](img.png)
 
-## Quick Start
+## Quick Steps
 
 1. [Download](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) or clone this repository.
 2. Extract the ZIP file if you downloaded the repository.
