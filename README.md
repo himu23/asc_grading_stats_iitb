@@ -1,56 +1,55 @@
-quick steps:
-1) download/clone the repo.
-2) open chrome(or brave) and go to chrome://extensions
-3) enable developer mode in the top right corner.
-4) click "Load unpacked" in the top left.
-5) select the ext_src folder from the downloaded repo.
-6) login to asc.iitb.ac.in. go to grading statistics
-7) click the extension icon in the browser toolbar.
-8) enter course codes in this format {CS101}{MA105}{CE102}.
-9) wait for the extension to do its work.
-10) use the Copy Table button to paste data into Excel.
-
 # ASC Grade Explorer | IIT Bombay
+
+![GitHub stars](https://img.shields.io/github/stars/himu23/asc_grading_stats_iitb?style=flat)
+![GitHub forks](https://img.shields.io/github/forks/himu23/asc_grading_stats_iitb?style=flat)
+![License](https://img.shields.io/github/license/himu23/asc_grading_stats_iitb)
+![Manifest](https://img.shields.io/badge/Manifest-V3-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
+
+> If you find this extension useful, consider giving the repository a ⭐ and sharing it with your batchmates and juniors.
 
 A browser extension that automates the retrieval of course grading statistics from IIT Bombay's ASC portal.
 
-Enter multiple course codes, and the extension automatically searches previous semesters, extracts the latest available grading distributions and displays them in a single table.
+Enter multiple course codes separated by spaces, and the extension automatically searches previous semesters, extracts the latest available grading distributions and displays them in a single table.
 
 Useful for shortlisting electives, comparing grading distributions and planning course registration.
 
-![ASC Grade Explorer](img.png)
-
 [Watch Demo](demo.mp4) · [Download Extension](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) · [Report an Issue](https://github.com/himu23/asc_grading_stats_iitb/issues)
+
+![ASC Grade Explorer](img.png)
 
 ## Quick Start
 
 1. [Download](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) and extract the repository.
 2. Open `chrome://extensions/` in Chrome or `brave://extensions/` in Brave.
-3. Enable **Developer mode**.
+3. Enable **Developer mode** in the top-right corner.
 4. Click **Load unpacked**.
-5. Select the `ext_src` folder.
-6. Log in to [ASC IIT Bombay](https://asc.iitb.ac.in/) and open **Grading Statistics**.
+5. Select the `ext_src` folder from the downloaded repository.
+6. Log in to [ASC IIT Bombay](https://asc.iitb.ac.in/) and navigate to **Grading Statistics**.
 7. Click the extension icon in your browser toolbar.
 8. Enter your course codes separated by spaces.
 
-```text
-CS101 MA105 CE102
-```
+   ```text
+   CS101 MA105 CE102
+   ```
 
-9. Click **Execute Fetch** and keep the popup open.
+9. Click **Execute Fetch** and keep the extension popup open until the process completes.
 10. Click **Copy Table** to paste the results into Excel or Google Sheets.
 
 ## Features
 
-- **Multiple course lookup** — Fetch grading statistics for multiple courses in one go.
-- **Automatic semester search** — Automatically find the latest available grading data.
-- **Section-wise statistics** — View individual grade distributions for each section.
-- **Combined results table** — Compare multiple courses in one place.
-- **Spreadsheet support** — Copy results directly into Excel or Google Sheets.
-- **Flexible input** — Enter course codes using spaces or newlines.
-- **Duplicate removal** — Automatically remove repeated course codes.
-- **Case-insensitive input** — Automatically convert course codes to uppercase.
-- **Local execution** — Runs entirely within your browser without a separate backend.
+| Feature | Description |
+|---------|-------------|
+| Multiple course lookup | Fetch grading statistics for multiple courses in one go |
+| Automatic semester search | Automatically find the latest available grading data |
+| Section-wise statistics | View individual grade distributions for each section |
+| Combined results table | Compare multiple courses in a single table |
+| Spreadsheet support | Copy results directly into Excel or Google Sheets |
+| Flexible input | Enter course codes using spaces or newlines |
+| Duplicate removal | Automatically remove repeated course codes |
+| Case-insensitive input | Automatically convert course codes to uppercase |
+| Local execution | Runs within your browser without a separate backend |
+| Open source | Freely available under the MIT License |
 
 ## Demo
 
@@ -64,13 +63,15 @@ CS101 MA105 CE102
 
 Extract the downloaded ZIP file.
 
-Alternatively, clone the repository.
+Alternatively, clone the repository using Git.
 
 ```bash
 git clone https://github.com/himu23/asc_grading_stats_iitb.git
 ```
 
 ### Step 2. Open the extensions page
+
+Enter the appropriate URL in your browser's address bar.
 
 | Browser | URL |
 |---------|-----|
@@ -95,22 +96,24 @@ The extension is now ready to use.
 1. Log in to [ASC IIT Bombay](https://asc.iitb.ac.in/).
 2. Navigate to **Grading Statistics**.
 3. Open the ASC Grade Explorer extension.
-4. Enter your course codes.
+4. Enter your course codes separated by spaces.
 5. Click **Execute Fetch**.
 6. Keep the extension popup open until the process completes.
-7. View or copy the results.
+7. View the results or click **Copy Table** to copy them into a spreadsheet.
 
 ### Supported Input Formats
 
-#### Space-separated course codes (Recommended)
+#### 1. Space-separated course codes (Recommended)
+
+Simply enter multiple course codes separated by spaces.
 
 ```text
 CS101 MA105 CE102
 ```
 
-#### One course code per line
+#### 2. One course code per line
 
-Useful when copying a list of courses from a spreadsheet.
+Useful when copying a list of courses from a spreadsheet or document.
 
 ```text
 CS101
@@ -118,7 +121,9 @@ MA105
 CE102
 ```
 
-#### Curly braces
+#### 3. Curly braces
+
+The extension also supports individually enclosed course codes.
 
 ```text
 {CS101}{MA105}{CE102}
@@ -126,15 +131,15 @@ CE102
 
 ### Input Handling
 
-Course codes are automatically converted to uppercase, and duplicates are removed.
+Course codes are automatically converted to uppercase, and duplicate entries are removed.
 
-For example, the following input
+#### Example input
 
 ```text
-cs101 MA105 ce102 CS101
+cs101 MA105 ce102 CS101 ma105
 ```
 
-is processed as
+#### Processed input
 
 ```text
 CS101 MA105 CE102
@@ -169,6 +174,14 @@ The following data is taken from the screenshot above.
 
 Since each course is searched independently, different courses may have results from different academic years and semesters.
 
+### Available Actions
+
+| Button | Function |
+|--------|----------|
+| Execute Fetch | Starts fetching grading statistics |
+| Copy Table | Copies the complete results table to the clipboard |
+| Reset | Clears the input and displayed results |
+
 ## How It Works
 
 For each course code, the extension automatically performs the following steps.
@@ -178,11 +191,29 @@ For each course code, the extension automatically performs the following steps.
 3. Checks Semester 2 followed by Semester 1.
 4. Moves to the previous year if grading data is unavailable.
 5. Continues searching until it finds a result or reaches 2021.
-6. Extracts section-wise grading statistics.
-7. Adds the results to a combined table.
-8. Moves to the next course.
+6. Collects the grading statistics for the course.
+7. Moves to the next course.
+8. Displays the combined results once all courses have been processed.
 
 The search stops at the first available grading distribution found for each course.
+
+### Example Search Sequence
+
+For a search performed in 2026, the extension checks semesters in the following order.
+
+```text
+2026 Semester 2
+2026 Semester 1
+2025 Semester 2
+2025 Semester 1
+2024 Semester 2
+2024 Semester 1
+...
+2021 Semester 2
+2021 Semester 1
+```
+
+If grading data is found for Semester 1 of 2025, the extension stops searching for that course and proceeds to the next course.
 
 ## Technical Details
 
@@ -250,6 +281,7 @@ asc_grading_stats_iitb/
 │
 ├── demo.mp4
 ├── img.png
+├── LICENSE
 └── README.md
 ```
 
@@ -272,6 +304,12 @@ Space-separated and newline-separated inputs are processed using a whitespace re
 
 ```javascript
 raw.split(/\s+/)
+```
+
+The extension also supports curly-brace input through a separate regular expression.
+
+```javascript
+const rx = /\{([a-zA-Z0-9\s]+)\}/g;
 ```
 
 Course codes are normalized and deduplicated using JavaScript's `Set` object.
@@ -319,9 +357,9 @@ The implementation includes a two-second delay before each form submission.
 
 ### 4. Automatic Semester Search
 
-The extension performs a reverse chronological search over academic years, checking Semester 2 followed by Semester 1.
+The extension searches academic years in descending order, checking Semester 2 followed by Semester 1.
 
-Simplified pseudocode:
+#### Simplified pseudocode
 
 ```python
 for course in courses:
@@ -344,14 +382,18 @@ Once a valid grading distribution is found, the extension stops searching for th
 
 #### Search Complexity
 
-For `C` unique courses and `Y` academic years searched, the maximum number of grading form submissions is:
+Let `C` represent the number of unique courses and `Y` represent the number of academic years searched.
+
+The maximum number of grading form submissions is given by the following expression.
 
 ```text
 2 × C × Y
 ```
 
-- Best case — `O(C)`
-- Worst case — `O(C × Y)`
+| Case | Complexity |
+|------|------------|
+| Best case | O(C) |
+| Worst case | O(C × Y) |
 
 Courses are processed sequentially. Actual execution time depends on ASC response times and the number of semesters searched.
 
@@ -364,7 +406,7 @@ const dom_nodes = new DOMParser()
     .parseFromString(raw_html, 'text/html');
 ```
 
-The parser extracts:
+The parser extracts the following information.
 
 - Academic year
 - Semester
@@ -387,7 +429,9 @@ The **Copy Table** feature copies the rendered table to the clipboard, allowing 
 
 ## Permissions and Privacy
 
-The extension declares the following permissions.
+### Required Permissions
+
+The extension declares the following permissions in its manifest.
 
 | Permission | Purpose |
 |------------|---------|
@@ -441,21 +485,35 @@ Courses that were last offered several years ago may take longer to retrieve.
 
 ### Some course codes are being ignored
 
-Use either whitespace-separated course codes or individually enclosed curly-brace entries.
+Make sure your course codes are separated by spaces or newlines.
 
-Avoid mixing the two formats.
+```text
+CS101 MA105 CE102
+```
+
+Avoid mixing plain-text and curly-brace formats.
+
+### The extension is not visible in the toolbar
+
+1. Click the extensions icon in your browser toolbar.
+2. Find **ASC Grade Explorer**.
+3. Click the pin icon next to the extension.
 
 ## Development
 
 No dependency installation or build process is required.
 
-1. Clone the repository.
+### Clone the repository
 
 ```bash
 git clone https://github.com/himu23/asc_grading_stats_iitb.git
+cd asc_grading_stats_iitb
 ```
 
-2. Open the repository in your preferred code editor.
+### Run locally
+
+1. Open the repository in your preferred code editor.
+2. Load the `ext_src` folder as an unpacked extension.
 3. Make changes inside `ext_src`.
 4. Open `chrome://extensions/`.
 5. Click the reload button for ASC Grade Explorer.
@@ -465,7 +523,7 @@ git clone https://github.com/himu23/asc_grading_stats_iitb.git
 
 Bug reports, feature suggestions and pull requests are welcome.
 
-If you encounter an issue, please include:
+If you encounter an issue, please include the following information.
 
 - Browser name and version
 - Course code used
@@ -483,10 +541,14 @@ All grading statistics are retrieved from the ASC portal. Please use the extensi
 
 Past grading distributions do not guarantee future grading patterns.
 
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
 ## Author
 
 Developed by [Himanshu Shete](https://github.com/himu23)
 
 Civil Engineering | CSE Minor | IIT Bombay
-
-If you find this extension useful, consider giving the repository a ⭐ and sharing it with your batchmates and juniors.
