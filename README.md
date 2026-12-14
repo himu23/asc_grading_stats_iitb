@@ -14,13 +14,13 @@ Enter multiple course codes separated by spaces, and the extension automatically
 
 Useful for shortlisting electives, comparing grading distributions and planning course registration.
 
-[Watch Demo](demo.mp4) · [Report an Issue](https://github.com/himu23/asc_grading_stats_iitb/issues)
+[Watch Demo](demo.mp4) · [Download Extension](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) · [Report an Issue](https://github.com/himu23/asc_grading_stats_iitb/issues)
 
 ![ASC Grade Explorer](img.png)
 
 ## Quick Start
 
-1. Download or clone this repository.
+1. [Download](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) or clone this repository.
 2. Extract the ZIP file if you downloaded the repository.
 3. Open `chrome://extensions/` in Chrome or `brave://extensions/` in Brave.
 4. Enable **Developer mode** in the top-right corner.
@@ -61,6 +61,8 @@ Useful for shortlisting electives, comparing grading distributions and planning 
 ### Step 1. Download or clone this repository
 
 #### Option 1. Download ZIP
+
+[Download ZIP](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip)
 
 1. Click the green **Code** button at the top of this repository.
 2. Select **Download ZIP**.
