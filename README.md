@@ -10,5 +10,3 @@
 8) enter course codes in this format {CS101}{MA105}{CE102}.
 9) wait for the extension to do its work.
 10) use the Copy Table button to paste data into Excel.
-
-https://docs.google.com/spreadsheets/d/1XU2FCw3gk-nWLohoJb6fPC5_1WUAnOm7CrWNVycObgs/edit?usp=sharing
