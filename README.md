@@ -22,7 +22,7 @@ Useful for shortlisting electives, comparing grading distributions and planning 
 
 1. [Download](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) or clone this repository.
 2. Extract the ZIP file if you downloaded the repository.
-3. Open `chrome://extensions/` in Chrome or `brave://extensions/` in Brave.
+3. Open `chrome://extensions/` in Chrome or in Brave.
 4. Enable **Developer mode** in the top-right corner.
 5. Click **Load unpacked** in the top-left corner.
 6. Select the `ext_src` folder from the downloaded repository.
@@ -78,10 +78,7 @@ git clone https://github.com/himu23/asc_grading_stats_iitb.git
 
 Enter the appropriate URL in your browser's address bar.
 
-| Browser | URL |
-|---------|-----|
-| Google Chrome | `chrome://extensions/` |
-| Brave | `brave://extensions/` |
+ `chrome://extensions/` 
 
 ### Step 3. Enable Developer Mode
 
