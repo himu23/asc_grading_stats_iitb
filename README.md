@@ -26,7 +26,7 @@ Enter multiple course codes separated by spaces, and the extension automatically
 
 Useful for shortlisting electives, comparing grading distributions and planning course registration.
 
-[Watch Demo](demo.mp4) · [Download Extension](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) · [Report an Issue](https://github.com/himu23/asc_grading_stats_iitb/issues)
+[Watch Demo](#demo) · [Download Extension](https://github.com/himu23/asc_grading_stats_iitb/archive/refs/heads/main.zip) · [Report an Issue](https://github.com/himu23/asc_grading_stats_iitb/issues)
 
 ![ASC Grade Explorer](img.png)
 
@@ -65,8 +65,7 @@ Useful for shortlisting electives, comparing grading distributions and planning 
 | Open source | Freely available under the MIT License |
 
 ## Demo
-
-[Click here to watch the demo video](demo.mp4)
+https://github.com/user-attachments/assets/1ed265f9-1a25-4a83-b0b0-8a156da26533
 
 ## Installation
 
